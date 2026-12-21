@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.weardo/soupup-greenscreen-mcp",
+  "title": "soupup.ai Green Screen Memes, VFX Overlays & Chroma-Key MCP",
+  "description": "Free zero-auth remote MCP: 1,177+ pixel-verified green screen MP4s with auto-detected chroma hex & FFmpeg commands",
+  "repository": {
+    "url": "https://github.com/weardo/soupup-greenscreen-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://greenscreen.soupup.ai/mcp"
+    }
+  ]
+}
