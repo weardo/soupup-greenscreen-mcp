@@ -1,0 +1,34 @@
+{
+  "name": "soupup-greenscreen-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Free zero-auth MCP server (Streamable HTTP + local stdio) for 1,177+ pixel-verified chroma-key green screen MP4s with auto-detected chroma hex & FFmpeg commands.",
+  "main": "mcp-server.mjs",
+  "bin": {
+    "soupup-greenscreen-mcp": "./mcp-server.mjs"
+  },
+  "scripts": {
+    "start": "node mcp-server.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/weardo/soupup-greenscreen-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "green-screen",
+    "chroma-key",
+    "ffmpeg",
+    "remotion",
+    "video-editing",
+    "vfx",
+    "cloudflare-workers"
+  ]
+}
